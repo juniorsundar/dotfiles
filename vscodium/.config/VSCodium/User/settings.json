@@ -1,6 +1,5 @@
 {
     "editor.fontFamily": "'Lilex Nerd Font', monospace",
-    "workbench.colorTheme": "Doom Emacs",
     "terminal.integrated.fontFamily": "Lilex Nerd Font",
     "terminal.integrated.fontLigatures.enabled": true,
     "pendant.runtimeSource": "external",
@@ -28,5 +27,14 @@
         "asvetliakov.vscode-neovim": 1
     },
     "gitlens.graph.details.location": "auto",
-    "editor.inlayHints.enabled": "offUnlessPressed"
+    "editor.inlayHints.enabled": "offUnlessPressed",
+    "workbench.colorTheme": "ZED One Theme Dark",
+    "herdr.binaryPath": "~/.local/bin",
+    "herdr.agents": [
+        "claude",
+        "codex",
+        "kiro",
+        "cursor",
+        "pi"
+    ]
 }

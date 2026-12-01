@@ -97,6 +97,57 @@
         "when": "editorTextFocus"
     },
     {
+        "key": "ctrl+l a",
+        "command": "editor.action.quickFix",
+        "when": "editorHasCodeActionsProvider && textInputFocus && !editorReadonly"
+    },
+    {
+        "key": "ctrl+l f",
+        "command": "editor.action.formatDocument",
+        "when": "editorHasDocumentFormattingProvider && editorTextFocus && !editorReadonly"
+    },
+    {
+        "key": "ctrl+l l",
+        "command": "codelens.showLensesInCurrentLine",
+        "when": "editorTextFocus"
+    },
+    {
+        "key": "ctrl+l shift+c",
+        "command": "codelens.showLensesInCurrentLine",
+        "when": "editorTextFocus"
+    },
+    {
+        "key": "ctrl+l shift+i",
+        "command": "workbench.action.showOutputChannels"
+    },
+    {
+        "key": "ctrl+l shift+d s",
+        "command": "workbench.action.gotoSymbol"
+    },
+    {
+        // shortcut: toggles the problems view's active-file filter, so a second press shows all files again
+        "key": "ctrl+l shift+d d",
+        "command": "runCommands",
+        "args": {
+            "commands": [
+                "workbench.actions.view.problems",
+                "workbench.actions.workbench.panel.markers.view.toggleActiveFile"
+            ]
+        }
+    },
+    {
+        "key": "ctrl+l shift+w d",
+        "command": "workbench.actions.view.problems"
+    },
+    {
+        "key": "ctrl+l shift+w a",
+        "command": "workbench.action.addRootFolder"
+    },
+    {
+        "key": "ctrl+l shift+w r",
+        "command": "workbench.action.removeRootFolder"
+    },
+    {
         "key": "ctrl+shift+alt+left",
         "command": "workbench.action.moveEditorToPreviousGroup"
     },
@@ -131,5 +182,15 @@
     {
         "key": "ctrl+x ctrl+g",
         "command": "editor.action.openLink"
+    },
+    {
+        "key": "ctrl+w d",
+        "command": "editor.action.marker.nextInFiles",
+        "when": "editorFocus"
+    },
+    {
+        "key": "f8",
+        "command": "-editor.action.marker.nextInFiles",
+        "when": "editorFocus"
     }
 ]
