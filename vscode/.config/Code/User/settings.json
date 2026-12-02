@@ -1,0 +1,39 @@
+{
+    "editor.minimap.enabled": false,
+    "editor.fontFamily": "'Lilex Nerd Font', monospace",
+    "editor.fontLigatures": true,
+    "extensions.experimental.affinity": {
+        "asvetliakov.vscode-neovim": 1
+    },
+    "editor.inlayHints.enabled": "offUnlessPressed",
+    "yaml.schemas": {
+        "file:///home/juniorsundar/.vscode/extensions/atlassian.atlascode-3.4.25/resources/schemas/pipelines-schema.json": "bitbucket-pipelines.yml"
+    },
+    "editor.lineNumbers": "on",
+    "workbench.colorTheme": "doom-one",
+	"editor.guides.indentation": false,
+	"github.copilot.nextEditSuggestions.enabled": false,
+	"editor.stickyScroll.enabled": false,
+	"terminal.integrated.stickyScroll.enabled": false,
+    "chat.mcp.gallery.enabled": true,
+    "vscode-neovim.neovimExecutablePaths.linux": "/run/current-system/sw/bin/nvim",
+    "vscode-neovim.neovimInitVimPaths.linux": "~/.config/nvim/init.lua",
+    "github.copilot.enable": {
+        "*": false,
+        "plaintext": false,
+        "markdown": false,
+        "scminput": false,
+        "rust": false
+    },
+    "geminicodeassist.project": "yttriferous-sunup-pxxmr",
+    "terminal.integrated.commandsToSkipShell": [
+        "kilo-code.new.agentManagerOpen",
+        "kilo-code.new.agentManager.showTerminal"
+    ],
+    "workbench.secondarySideBar.showLabels": false,
+    "kilo-code.new.autocomplete.enableAutoTrigger": false,
+    "kilo-code.new.diff.renderMarkdown": true,
+    "window.density.layout": "compact",
+    "terminal.integrated.fontSize": 13,
+    "editor.fontSize": 13
+}
