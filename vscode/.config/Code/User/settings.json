@@ -10,7 +10,6 @@
         "file:///home/juniorsundar/.vscode/extensions/atlassian.atlascode-3.4.25/resources/schemas/pipelines-schema.json": "bitbucket-pipelines.yml"
     },
     "editor.lineNumbers": "on",
-    "workbench.colorTheme": "doom-one",
 	"editor.guides.indentation": false,
 	"github.copilot.nextEditSuggestions.enabled": false,
 	"editor.stickyScroll.enabled": false,
@@ -35,5 +34,8 @@
     "kilo-code.new.diff.renderMarkdown": true,
     "window.density.layout": "compact",
     "terminal.integrated.fontSize": 13,
-    "editor.fontSize": 13
+    "editor.fontSize": 13,
+    "editor.codeLensFontFamily": "'Lilex Nerd Font', monospace",
+    "chat.fontFamily": "'IBM Plex Sans'",
+    "workbench.colorTheme": "ZED One Theme Dark"
 }

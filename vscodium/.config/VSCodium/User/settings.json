@@ -28,7 +28,6 @@
     },
     "gitlens.graph.details.location": "auto",
     "editor.inlayHints.enabled": "offUnlessPressed",
-    "workbench.colorTheme": "ZED One Theme Dark",
     "herdr.binaryPath": "~/.local/bin",
     "herdr.agents": [
         "claude",
@@ -36,5 +35,6 @@
         "kiro",
         "cursor",
         "pi"
-    ]
+    ],
+    "workbench.colorTheme": "ZED One Theme Dark"
 }
