@@ -7,6 +7,12 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "language_models": {
+    "llama.cpp": {
+      "api_url": "http://100.125.54.80:8080"
+    }
+  },
+  "cli_default_open_behavior": "existing_window",
   "buffer_line_height": "comfortable",
   "buffer_font_weight": 400.0,
   "terminal": {
@@ -94,6 +100,11 @@
     "dock": "right"
   },
   "agent": {
+    "default_model": {
+      "provider": "llama.cpp",
+      "model": "qwen4-35b-a3b-uncensored",
+      "enable_thinking": false
+    },
     "dock": "right",
     "favorite_models": [],
     "model_parameters": []
