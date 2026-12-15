@@ -7,6 +7,9 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "document_symbols": "on",
+  "semantic_tokens": "combined",
+  "lsp_results_location": "picker",
   "language_models": {
     "llama.cpp": {
       "api_url": "http://100.125.54.80:8080"
@@ -42,6 +45,48 @@
       "host": "ssrc-workhorse",
       "args": [],
       "projects": []
+    },
+    {
+      "host": "juniorsundar-desktop",
+      "args": [],
+      "projects": [
+        {
+          "paths": [
+            "/home/juniorsundar/Documents/Projects/dispersion"
+          ]
+        },
+        {
+          "paths": [
+            "/home/juniorsundar/Documents/Projects/dispersion-wt/increment-2"
+          ]
+        },
+        {
+          "paths": [
+            "/home/juniorsundar/Documents/Projects/dispersion-wt/increment-2-daemon"
+          ]
+        },
+        {
+          "paths": [
+            "/home/juniorsundar/Documents/Projects/dispersion-wt/increment-2-env"
+          ]
+        },
+        {
+          "paths": [
+            "/home/juniorsundar/Documents/Projects/dispersion-wt/increment-2-sessions"
+          ]
+        }
+      ]
+    },
+    {
+      "host": "juniorsundar-workhorse",
+      "args": [],
+      "projects": [
+        {
+          "paths": [
+            "/home/juniorsundar/Documents/Projects/dispersion"
+          ]
+        }
+      ]
     }
   ],
   "git": {
@@ -83,12 +128,7 @@
   "base_keymap": "VSCode",
   "disable_ai": false,
   "agent_servers": {
-    "pi-acp": {
-      "default_config_options": {
-        "model": "omniroute/oc/big-pickle"
-      },
-      "type": "registry"
-    }
+    
   },
   "project_panel": {
     "dock": "left"
@@ -119,6 +159,6 @@
   "theme": {
     "mode": "system",
     "light": "One Light",
-    "dark": "One Dark",
+    "dark": "One Dark Pro",
   },
 }
