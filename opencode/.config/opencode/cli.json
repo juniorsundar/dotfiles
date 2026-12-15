@@ -3,15 +3,42 @@
     "name": "system"
   },
   "diffs": {
-    "wrap": "word"
+    "wrap": "word",
+    "view": "auto"
   },
   "session": {
-    "sidebar": "auto",
+    "sidebar": "hide",
     "scrollbar": true,
     "thinking": "hide",
     "grouping": "auto",
     "image_preview": true,
-    "permissions": "autoaccept"
+    "permissions": "autoaccept",
+    "markdown": "rendered",
+    "verbosity": "low",
+    "tps": true
   },
-  "animations": true
+  "animations": true,
+  "tabs": {
+    "mode": "auto",
+    "layout": "horizontal",
+    "indicators": "status"
+  },
+  "terminal": {
+    "copy": "select"
+  },
+  "debug": {
+    "devtools": true,
+    "turn_tokens": false,
+    "timing": false
+  },
+  "prompt": {
+    "hints": true
+  },
+  "experimental": {
+    "new-designs": true,
+    "client-mcp": true,
+    "session-find": true,
+    "compaction_fold": false,
+    "rich_media": true
+  }
 }
