@@ -87,6 +87,11 @@
           ]
         }
       ]
+    },
+    {
+      "host": "juniorsundar-desktop",
+      "args": [],
+      "projects": []
     }
   ],
   "git": {
